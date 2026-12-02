@@ -192,6 +192,7 @@
 ### Monitors
 - [Use monitors to generate alerts and notifications](https://docs-xcor.paloaltonetworks.com/investigate/alerts/monitors.md): Create and manage monitors that generate alerts and notifications from your data, and compare thresholds against historical data.
 - [Monitor details](https://docs-xcor.paloaltonetworks.com/investigate/alerts/monitors/monitor-details.md): View and interpret the monitor detail page, including query results, alert history, and change events.
+- [Monitor details (Early Access)](https://docs-xcor.paloaltonetworks.com/investigate/alerts/monitors/monitor-redesign.md): View a monitor's definition, alert status, history, query results, routing, and ownership in the redesigned monitor page.
 - [Monitor actions](https://docs-xcor.paloaltonetworks.com/investigate/alerts/monitors/monitor-actions.md): Learn about the actions you can take on Cortex XCOR monitors.
 - [Use annotations with monitors](https://docs-xcor.paloaltonetworks.com/investigate/alerts/monitors/monitor-annotations.md): Add text annotations and template variables to monitors so notifications and detail pages give on-call engineers context.
 - [Add templated links to monitors](https://docs-xcor.paloaltonetworks.com/investigate/alerts/monitors/annotation-links.md): Configure dashboard and log links on monitors so responders open investigation context scoped to each alert signal.
