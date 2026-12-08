@@ -341,6 +341,7 @@
 ### Integrate
 - [Integrate with Cortex XCOR](https://docs-xcor.paloaltonetworks.com/integrate.md): Learn how to integrate third-party tools and services with Cortex XCOR.
 - [Navigate the Integrations Hub](https://docs-xcor.paloaltonetworks.com/integrate/integrations-hub.md): Learn how to browse, configure, and monitor integrations from the Integrations Hub in Cortex XCOR.
+- [Operator external APIs](https://docs-xcor.paloaltonetworks.com/integrate/operator-apis.md): Use the REST Agent API, Agent2Agent (A2A) protocol, and MCP server to interact with Cortex XCOR Operator from external tools and workflows.
 
 ### MCP server
 - [Cortex XCOR MCP server](https://docs-xcor.paloaltonetworks.com/integrate/mcp-server.md): Learn how to connect large language models to the Cortex XCOR MCP server.
