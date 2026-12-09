@@ -78,6 +78,7 @@
 - [Visualize proportional data with pie charts](https://docs-xcor.paloaltonetworks.com/observe/dashboards/panels/pie-chart.md): Create and customize pie chart data visualization panels for Cortex XCOR dashboards.
 - [Visualize service topology with panels](https://docs-xcor.paloaltonetworks.com/observe/dashboards/panels/service-topology.md): View and customize service topology panels for Cortex XCOR dashboards.
 - [Compare SLO availability across periods with Single SLO panels](https://docs-xcor.paloaltonetworks.com/observe/dashboards/panels/single-slo.md): Create and customize Single SLO panels that compare one service level objective's availability across multiple time periods on Cortex XCOR dashboards.
+- [Track the status of multiple SLOs with SLO List panels](https://docs-xcor.paloaltonetworks.com/observe/dashboards/panels/slo-list.md): Create and customize SLO List panels that list service level objectives with their status, availability, and remaining error budget on Palo Alto Networks Cortex XCOR dashboards.
 - [Visualize large statistic numbers with stat charts](https://docs-xcor.paloaltonetworks.com/observe/dashboards/panels/stat-chart.md): Create and customize stat chart data visualization panels for Cortex XCOR dashboards.
 - [Visualize the status history](https://docs-xcor.paloaltonetworks.com/observe/dashboards/panels/status-history.md): Create and customize status history data visualization panels for Cortex XCOR dashboards.
 - [Display data in a table](https://docs-xcor.paloaltonetworks.com/observe/dashboards/panels/table.md): Create and customize tables of data from query results for Cortex XCOR dashboards.
@@ -400,6 +401,7 @@
 
 ### CXDOT Collector integrations
 - [CXDOT Collector integrations](https://docs-xcor.paloaltonetworks.com/ingest/xcor/integrations/collector.md): Use CXDOT Collector integrations to send telemetry data to Cortex XCOR.
+- [Amazon MSK (Agent)](https://docs-xcor.paloaltonetworks.com/ingest/xcor/integrations/collector/amazon_msk.md): Kafka broker, request, replication and host metrics from an Amazon MSK cluster, collected from the Prometheus exporters that MSK open monitoring runs on each broker. This integration reads the brokers directly and doesn't collect the metrics that Amazon CloudWatch reports for MSK in the AWS/Kafka na…
 - [Apache](https://docs-xcor.paloaltonetworks.com/ingest/xcor/integrations/collector/apache.md): Apache HTTP Server connection, request, traffic, and worker metrics.
 - [Apache Cassandra](https://docs-xcor.paloaltonetworks.com/ingest/xcor/integrations/collector/cassandra.md): Apache Cassandra node, table, and Java Virtual Machine runtime metrics collected over JMX.
 - [Apache HBase](https://docs-xcor.paloaltonetworks.com/ingest/xcor/integrations/collector/hbase.md): Apache HBase master and RegionServer metrics collected over JMX, including requests and latency, regions and store files, the block cache, flushes and compactions, the write-ahead log, and the Java Virtual Machine runtime.
@@ -418,11 +420,16 @@
 - [Docker](https://docs-xcor.paloaltonetworks.com/ingest/xcor/integrations/collector/docker.md): Per-container CPU, memory, block I/O, network, process and uptime metrics from a Docker daemon, plus the daemon's own container and image counts.
 - [Elasticsearch](https://docs-xcor.paloaltonetworks.com/ingest/xcor/integrations/collector/elasticsearch.md): Collect cluster, node, index, operating system, process, and JVM metrics from Elasticsearch.
 - [Envoy](https://docs-xcor.paloaltonetworks.com/ingest/xcor/integrations/collector/envoy.md): Envoy listener, cluster, and traffic metrics.
+- [etcd](https://docs-xcor.paloaltonetworks.com/ingest/xcor/integrations/collector/etcd.md): etcd raft consensus, leadership, disk latency, key-value store, peer network, and gRPC metrics, scraped from each member's Prometheus endpoint.
+- [Fluent Bit](https://docs-xcor.paloaltonetworks.com/ingest/xcor/integrations/collector/fluentbit.md): Fluent Bit input, filter, and output plugin metrics, scraped from its built-in HTTP server.
+- [Fluentd](https://docs-xcor.paloaltonetworks.com/ingest/xcor/integrations/collector/fluentd.md): Fluentd plugin metrics — records emitted, buffer flushes, retries, and buffer size for each input, filter, and output plugin — read from Fluentd's monitor agent.
+- [gRPC Health](https://docs-xcor.paloaltonetworks.com/ingest/xcor/integrations/collector/grpc_check.md): Health checks for gRPC servers over the gRPC Health Checking Protocol — whether each configured server or service answers as serving, and the status code of each check.
 - [Hadoop YARN](https://docs-xcor.paloaltonetworks.com/ingest/xcor/integrations/collector/yarn.md): Hadoop YARN cluster, application, node, and CapacityScheduler queue metrics read from a ResourceManager's REST API.
 - [HAProxy](https://docs-xcor.paloaltonetworks.com/ingest/xcor/integrations/collector/haproxy.md): HAProxy connection, request, and session metrics.
 - [Hasura](https://docs-xcor.paloaltonetworks.com/ingest/xcor/integrations/collector/hasura.md): Hasura GraphQL Engine request, subscription, event trigger, and Postgres connection metrics.
 - [Host](https://docs-xcor.paloaltonetworks.com/ingest/xcor/integrations/collector/host.md): Operating system metrics from the machine running the Collector, including CPU, memory, disk, file system, network, load, paging, process counts, and uptime.
 - [HTTP Check](https://docs-xcor.paloaltonetworks.com/ingest/xcor/integrations/collector/http_check.md): Availability, response time, and certificate expiry metrics for the HTTP endpoints your services depend on.
+- [IIS](https://docs-xcor.paloaltonetworks.com/ingest/xcor/integrations/collector/iis.md): Site, application pool and request metrics from Microsoft Internet Information Services (IIS) on Windows hosts, read from its performance counters.
 - [JMX](https://docs-xcor.paloaltonetworks.com/ingest/xcor/integrations/collector/jmx.md): Runtime metrics from Java apps that expose Java Management Extensions.
 - [Kubernetes](https://docs-xcor.paloaltonetworks.com/ingest/xcor/integrations/collector/kubernetes.md): Kubernetes workload, node, cluster state, and control-plane metrics, and Kubernetes logs.
 - [Linux](https://docs-xcor.paloaltonetworks.com/ingest/xcor/integrations/collector/linux.md): Journal records and unit-state metrics from systemd on Linux hosts, optional forwarded syslog records, and target health for the journal, system bus, and listener.
@@ -436,6 +443,7 @@
 - [NGINX](https://docs-xcor.paloaltonetworks.com/ingest/xcor/integrations/collector/nginx.md): NGINX connection and request metrics scraped from the stub_status endpoint.
 - [OpenMetrics](https://docs-xcor.paloaltonetworks.com/ingest/xcor/integrations/collector/openmetrics.md): Metrics scraped from OpenMetrics and Prometheus endpoints.
 - [Oracle Database](https://docs-xcor.paloaltonetworks.com/ingest/xcor/integrations/collector/oracle.md): Oracle Database health and workload metrics, including sessions, wait and response time, cache hit ratios, I/O, and tablespace usage per pluggable database.
+- [Oracle WebLogic Server](https://docs-xcor.paloaltonetworks.com/ingest/xcor/integrations/collector/weblogic.md): Oracle WebLogic Server metrics collected over JMX, including thread pools and work managers, network channels, web applications and servlets, JMS, resource adapter connection pools, and the Java Virtual Machine runtime.
 - [OTLP](https://docs-xcor.paloaltonetworks.com/ingest/xcor/integrations/collector/otlp.md): Logs, metrics, and traces ingested over the OpenTelemetry Protocol from instrumented apps.
 - [PostgreSQL](https://docs-xcor.paloaltonetworks.com/ingest/xcor/integrations/collector/postgres.md): PostgreSQL connection and workload metrics.
 - [RabbitMQ](https://docs-xcor.paloaltonetworks.com/ingest/xcor/integrations/collector/rabbitmq.md): RabbitMQ message, connection, channel, queue, and Erlang runtime metrics.
