@@ -276,7 +276,7 @@
 - [Manage metric pools](https://docs-xcor.paloaltonetworks.com/control/shaping/shape-metrics/quotas/manage-pools.md): Add, edit, and preview metric pool quota allocations on the Metrics Quotas page in Cortex XCOR.
 
 ### Shape metrics
-- [Long-term downsampling](https://docs-xcor.paloaltonetworks.com/control/shaping/shape-metrics/downsampling.md): Learn how long-term downsampling compacts persisted metrics and its effect on each metric type.
+- [Long-term downsampling](https://docs-xcor.paloaltonetworks.com/control/shaping/shape-metrics/downsampling.md): Learn how long-term downsampling compacts persisted metrics, its effect on each metric type, and what happens when a metric has a missing or incorrect type.
 
 ### Sample traces
 - [Sample your traces](https://docs-xcor.paloaltonetworks.com/control/shaping/sample-traces.md): Use sampling in Cortex XCOR to help control costs and maximize the usefulness of your tracing data.
