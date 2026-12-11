@@ -35,6 +35,7 @@
 - [Case study: responding to incidents](https://docs-xcor.paloaltonetworks.com/overview/case-studies/respond-to-incidents.md): A narrative walkthrough of an on-call engineer investigating and resolving a production incident using Cortex XCOR.
 - [Case study: protecting a telemetry data budget](https://docs-xcor.paloaltonetworks.com/overview/case-studies/manage-budgets.md): A narrative walkthrough of an administrator investigating a telemetry data spike, repartitioning consumption, and revising budgets in Cortex XCOR.
 - [Case study: creating a service-health dashboard](https://docs-xcor.paloaltonetworks.com/overview/case-studies/create-dashboards.md): A narrative walkthrough of an engineer building a reusable service-health dashboard with variables, panels, and events in Cortex XCOR.
+- [Case study: triaging app issues with traces](https://docs-xcor.paloaltonetworks.com/overview/case-studies/triage-with-traces.md): A narrative walkthrough of an engineer using Trace Explorer, change events, Differential Diagnosis (DDx), and trace metrics to triage an on-call issue and build reusable monitoring in Cortex XCOR.
 
 ### Guides
 - [Cortex XCOR guides](https://docs-xcor.paloaltonetworks.com/overview/guides.md): Learn about common workflows in Cortex XCOR.
@@ -153,7 +154,6 @@
 ### Search traces
 - [Search and filter trace data](https://docs-xcor.paloaltonetworks.com/investigate/querying/traces.md): Learn how to define a search in Trace Explorer and build a filter for trace data.
 - [Trace Explorer features overview](https://docs-xcor.paloaltonetworks.com/investigate/querying/traces/features.md): Learn about the features in Trace Explorer you can use to explore trace data.
-- [Examples for tracing](https://docs-xcor.paloaltonetworks.com/investigate/querying/traces/examples.md): Learn how to use distributed tracing tools in Cortex XCOR.
 
 ### Query data
 - [Search and filter change events](https://docs-xcor.paloaltonetworks.com/investigate/querying/filter-events.md): Search and filter change events in Cortex XCOR to identify the root cause of issues.
