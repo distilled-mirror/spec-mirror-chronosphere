@@ -399,6 +399,14 @@
 - [Ingest Google Cloud metrics](https://docs-xcor.paloaltonetworks.com/ingest/xcor/integrations/server/gcp/metrics.md): Learn how to ingest Google Cloud metrics into Cortex XCOR.
 - [Ingest Google Cloud logs](https://docs-xcor.paloaltonetworks.com/ingest/xcor/integrations/server/gcp/logs.md): Learn how to send Google Cloud logs to Cortex XCOR with a Dataflow job.
 
+### Salesforce
+- [Salesforce](https://docs-xcor.paloaltonetworks.com/ingest/xcor/integrations/server/salesforce.md): Salesforce org limits from the REST API limits resource, such as the daily API request allocation, storage, and platform events, as the maximum and remaining allocation of each limit, plus the org's license counts and async Apex job counts. Where the Logs tab is shown, the security and audit events…
+- [Ingest Salesforce metrics](https://docs-xcor.paloaltonetworks.com/ingest/xcor/integrations/server/salesforce/metrics.md): Learn how to collect Salesforce org limits, license counts, and async Apex job counts in Cortex XCOR.
+
+### Vercel
+- [Vercel](https://docs-xcor.paloaltonetworks.com/ingest/xcor/integrations/server/vercel.md): The log records a Vercel Log Drain sends, such as build output, function logs, requests, and firewall actions, as logs. Where the Metrics tab is shown, Vercel Observability Plus metrics for one team from the Observability query API are also available in preview, read for each 10-minute period about…
+- [Ingest Vercel logs](https://docs-xcor.paloaltonetworks.com/ingest/xcor/integrations/server/vercel/logs.md): Learn how to send Vercel logs to Cortex XCOR with a Log Drain.
+
 ### CXDOT Collector integrations
 - [CXDOT Collector integrations](https://docs-xcor.paloaltonetworks.com/ingest/xcor/integrations/collector.md): Use CXDOT Collector integrations to send telemetry data to Cortex XCOR.
 - [Amazon MSK (Agent)](https://docs-xcor.paloaltonetworks.com/ingest/xcor/integrations/collector/amazon_msk.md): Kafka broker, request, replication and host metrics from an Amazon MSK cluster, collected from the Prometheus exporters that MSK open monitoring runs on each broker. This integration reads the brokers directly and doesn't collect the metrics that Amazon CloudWatch reports for MSK in the AWS/Kafka na…
@@ -463,7 +471,7 @@
 ### Palo Alto Networks Telemetry Pipeline
 - [Palo Alto Networks Telemetry Pipeline](https://docs-xcor.paloaltonetworks.com/ingest/pipeline.md): Learn about Palo Alto Networks Telemetry Pipeline and when to use it to ingest data into Cortex XCOR.
 - [Navigate the Palo Alto Networks Telemetry Pipeline web interface](https://docs-xcor.paloaltonetworks.com/ingest/pipeline/navigate.md): Learn how to navigate the Palo Alto Networks Telemetry Pipeline web interface.
-- [Supply chain security](https://docs-xcor.paloaltonetworks.com/ingest/pipeline/security.md): Reference the Palo Alto Networks Telemetry Pipeline public keys.
+- [Supply chain security](https://docs-xcor.paloaltonetworks.com/ingest/pipeline/security.md): Reference the Palo Alto Networks Telemetry Pipeline public keys and signatures.
 - [Palo Alto Networks Telemetry Pipeline v3](https://docs-xcor.paloaltonetworks.com/ingest/pipeline/v3.md): Create and manage v3 pipelines in Palo Alto Networks Telemetry Pipeline.
 
 ### Palo Alto Networks Telemetry Pipeline v2
