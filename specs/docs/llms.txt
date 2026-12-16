@@ -42,6 +42,7 @@
 - [Respond to incidents](https://docs-xcor.paloaltonetworks.com/overview/guides/incident-response.md): A workflow guide for on-call engineers who receive, triage, investigate, and resolve alerts in Cortex XCOR.
 - [Create dashboards for service health](https://docs-xcor.paloaltonetworks.com/overview/guides/create-dashboards.md): Build a reusable Cortex XCOR standard dashboard with variables, PromQL panels, annotations, and change events.
 - [Manage telemetry data budgets](https://docs-xcor.paloaltonetworks.com/overview/guides/manage-budgets.md): A workflow guide for administrators who partition telemetry data, analyze consumption, and set budget thresholds in Cortex XCOR.
+- [Triage app issues with traces](https://docs-xcor.paloaltonetworks.com/overview/guides/triage-with-traces.md): A workflow guide for engineers who analyze distributed traces, isolate root causes, and build reusable trace monitoring in Cortex XCOR.
 
 ### Navigate
 - [Navigate the Cortex XCOR interface](https://docs-xcor.paloaltonetworks.com/navigate.md): Learn how to navigate Cortex XCOR to find the functions you need to gain insight into your platforms.
@@ -392,7 +393,14 @@
 
 ### Server integrations
 - [BlazeMeter API Monitoring](https://docs-xcor.paloaltonetworks.com/ingest/xcor/integrations/server/blazemeterapimonitoring.md): BlazeMeter API Monitoring (formerly Runscope) test results for each run and request step, including pass or fail status, assertions, response times, and status codes. Uses the same metric names as the Runscope Datadog integration.
+
+### Cloudflare
 - [Cloudflare](https://docs-xcor.paloaltonetworks.com/ingest/xcor/integrations/server/cloudflare.md): Cloudflare zone analytics from the GraphQL Analytics API: HTTP request, bandwidth, threat, security event, and DNS query metrics per zone.
+- [Ingest Cloudflare metrics](https://docs-xcor.paloaltonetworks.com/ingest/xcor/integrations/server/cloudflare/metrics.md): Learn how to ingest Cloudflare zone analytics metrics into Cortex XCOR.
+
+### Fivetran
+- [Fivetran](https://docs-xcor.paloaltonetworks.com/ingest/xcor/integrations/server/fivetran.md): Fivetran sync, transformation and connection events from Fivetran webhooks, as logs. Where the Metrics tab is shown, Fivetran connection health from the Fivetran REST API, read every 5 minutes, is also available in preview, such as each connection's setup, sync and update state, whether it is paused…
+- [Ingest Fivetran logs](https://docs-xcor.paloaltonetworks.com/ingest/xcor/integrations/server/fivetran/logs.md): Learn how to send Fivetran webhook events to Cortex XCOR as logs.
 
 ### Google Cloud
 - [Google Cloud](https://docs-xcor.paloaltonetworks.com/ingest/xcor/integrations/server/gcp.md): Send Google Cloud metrics and logs to Cortex XCOR.
