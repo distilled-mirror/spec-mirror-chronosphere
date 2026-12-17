@@ -51,6 +51,7 @@
 - [Ask Operator about your telemetry](https://docs-xcor.paloaltonetworks.com/navigate/operator.md): Learn how Operator answers questions, queries telemetry, edits dashboards, and drafts changes in Cortex XCOR.
 - [Operator interface reference](https://docs-xcor.paloaltonetworks.com/navigate/operator/interface.md): Reference for the controls, message elements, and keyboard shortcuts in Cortex XCOR Operator.
 - [Operator capabilities reference](https://docs-xcor.paloaltonetworks.com/navigate/operator/capabilities.md): Reference for the data Cortex XCOR Operator reads, the skills it uses, and the changes it can make.
+- [Create custom Operator skills](https://docs-xcor.paloaltonetworks.com/navigate/operator/custom-skills.md): Create, edit, and manage custom skills that teach Cortex XCOR Operator your team's workflows and conventions.
 - [Draft changes with Operator workspaces](https://docs-xcor.paloaltonetworks.com/navigate/operator/workspaces.md): Use Operator workspaces to draft, review, and save changes to dashboards, notebooks, monitors, SLOs, and notification policies.
 
 ### Navigate
@@ -392,6 +393,7 @@
 - [Azure metrics available in Cortex XCOR](https://docs-xcor.paloaltonetworks.com/ingest/xcor/integrations/server/azure/azure-metrics.md): Reference the Azure metrics that Cortex XCOR ingests.
 
 ### Server integrations
+- [BlazeMeter](https://docs-xcor.paloaltonetworks.com/ingest/xcor/integrations/server/blazemeter.md): BlazeMeter Performance test results from the v4 API, one value per finished test run, such as response times, percentiles, throughput, hits, and errors by response code, URL, and assertion, for the run and for each request label.
 - [BlazeMeter API Monitoring](https://docs-xcor.paloaltonetworks.com/ingest/xcor/integrations/server/blazemeterapimonitoring.md): BlazeMeter API Monitoring (formerly Runscope) test results for each run and request step, including pass or fail status, assertions, response times, and status codes. Uses the same metric names as the Runscope Datadog integration.
 
 ### Cloudflare
@@ -419,7 +421,9 @@
 - [CXDOT Collector integrations](https://docs-xcor.paloaltonetworks.com/ingest/xcor/integrations/collector.md): Use CXDOT Collector integrations to send telemetry data to Cortex XCOR.
 - [Amazon MSK (Agent)](https://docs-xcor.paloaltonetworks.com/ingest/xcor/integrations/collector/amazon_msk.md): Kafka broker, request, replication and host metrics from an Amazon MSK cluster, collected from the Prometheus exporters that MSK open monitoring runs on each broker. This integration reads the brokers directly and doesn't collect the metrics that Amazon CloudWatch reports for MSK in the AWS/Kafka na…
 - [Apache](https://docs-xcor.paloaltonetworks.com/ingest/xcor/integrations/collector/apache.md): Apache HTTP Server connection, request, traffic, and worker metrics.
+- [Apache ActiveMQ](https://docs-xcor.paloaltonetworks.com/ingest/xcor/integrations/collector/activemq.md): Apache ActiveMQ Classic and Apache Artemis (formerly ActiveMQ Artemis) broker, queue, topic, and address metrics collected over JMX, including memory, store, disk, and paging use, message counts and rates, connections, consumers, and producers, and the Java Virtual Machine runtime.
 - [Apache Cassandra](https://docs-xcor.paloaltonetworks.com/ingest/xcor/integrations/collector/cassandra.md): Apache Cassandra node, table, and Java Virtual Machine runtime metrics collected over JMX.
+- [Apache Flink](https://docs-xcor.paloaltonetworks.com/ingest/xcor/integrations/collector/flink.md): JVM, job, checkpoint, task, and operator metrics from Apache Flink JobManagers and TaskManagers, scraped from Flink's Prometheus metric reporter.
 - [Apache HBase](https://docs-xcor.paloaltonetworks.com/ingest/xcor/integrations/collector/hbase.md): Apache HBase master and RegionServer metrics collected over JMX, including requests and latency, regions and store files, the block cache, flushes and compactions, the write-ahead log, and the Java Virtual Machine runtime.
 - [Kafka](https://docs-xcor.paloaltonetworks.com/ingest/xcor/integrations/collector/kafka.md): Apache Kafka broker and Java Virtual Machine runtime metrics collected over JMX.
 - [Kafka Consumer](https://docs-xcor.paloaltonetworks.com/ingest/xcor/integrations/collector/kafka_consumer.md): Apache Kafka consumer group offsets and lag, partition offsets and replicas, and cluster broker counts collected from the Kafka admin API.
@@ -427,6 +431,7 @@
 - [Apache Spark](https://docs-xcor.paloaltonetworks.com/ingest/xcor/integrations/collector/spark.md): Apache Spark application metrics read from a driver's REST API, including executor memory and task throughput, garbage collection, shuffle volume, and persisted RDD storage.
 - [Apache Tomcat](https://docs-xcor.paloaltonetworks.com/ingest/xcor/integrations/collector/tomcat.md): Apache Tomcat application and Java Virtual Machine runtime metrics collected over JMX.
 - [Argo CD](https://docs-xcor.paloaltonetworks.com/ingest/xcor/integrations/collector/argocd.md): Application sync and health, reconciliation, repository, API server, notification and Go runtime metrics from Argo CD's components, scraped from their Prometheus endpoints.
+- [Buildkite](https://docs-xcor.paloaltonetworks.com/ingest/xcor/integrations/collector/buildkite.md): Buildkite agent worker, ping, job and log upload metrics and Agent Stack for Kubernetes controller metrics, scraped from their Prometheus endpoints.
 - [cert-manager](https://docs-xcor.paloaltonetworks.com/ingest/xcor/integrations/collector/cert_manager.md): Certificate lifecycle and expiry metrics from cert-manager, scraped from its controller's Prometheus endpoint.
 - [ClickHouse](https://docs-xcor.paloaltonetworks.com/ingest/xcor/integrations/collector/clickhouse.md): ClickHouse query, connection, merge, and replication metrics.
 - [Concourse CI](https://docs-xcor.paloaltonetworks.com/ingest/xcor/integrations/collector/concourse_ci.md): Concourse build, job scheduling, resource check, worker, garbage collection, database and API metrics, scraped from web nodes' Prometheus endpoint.
