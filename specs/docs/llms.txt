@@ -103,7 +103,6 @@
 - [Classic dashboards](https://docs-xcor.paloaltonetworks.com/observe/dashboards/classic-dashboards.md): Create and manage Grafana-based classic dashboards, and compare them with standard dashboards in Cortex XCOR.
 - [Migrate classic dashboards to standard dashboards](https://docs-xcor.paloaltonetworks.com/observe/dashboards/classic-dashboards/migrate-to-standard.md): Convert Grafana or classic dashboard JSON into standard dashboards using the Cortex XCOR API.
 - [Import Grafana dashboards](https://docs-xcor.paloaltonetworks.com/observe/dashboards/classic-dashboards/grafana-import.md): Import dashboards exported from Grafana 7.5 or earlier into Cortex XCOR as classic dashboards.
-- [Visualize dashboard contents with panels](https://docs-xcor.paloaltonetworks.com/observe/dashboards/classic-dashboards/classic-panels.md): Add and configure chart panels on a classic dashboard to transform, filter, and visualize the results of a query.
 
 ### Dashboards
 - [Standard dashboard config reference](https://docs-xcor.paloaltonetworks.com/observe/dashboards/endpoint_schema.md)
