@@ -399,6 +399,11 @@
 - [Cloudflare](https://docs-xcor.paloaltonetworks.com/ingest/xcor/integrations/server/cloudflare.md): Cloudflare zone analytics from the GraphQL Analytics API: HTTP request, bandwidth, threat, security event, and DNS query metrics per zone.
 - [Ingest Cloudflare metrics](https://docs-xcor.paloaltonetworks.com/ingest/xcor/integrations/server/cloudflare/metrics.md): Learn how to ingest Cloudflare zone analytics metrics into Cortex XCOR.
 
+### Confluent Cloud
+- [Confluent Cloud](https://docs-xcor.paloaltonetworks.com/ingest/xcor/integrations/server/confluentcloud.md): Confluent Cloud metrics from the Confluent Cloud Metrics API, for every Kafka cluster, connector, Schema Registry, ksqlDB application, and Flink compute pool the API key can read, one value per minute read every 5 minutes, such as bytes and records received and sent, consumer lag, retained bytes, ac…
+- [Ingest Confluent Cloud metrics](https://docs-xcor.paloaltonetworks.com/ingest/xcor/integrations/server/confluentcloud/metrics.md): Confluent Cloud metrics from the Confluent Cloud Metrics API, for every Kafka cluster, connector, Schema Registry, ksqlDB application, and Flink compute pool the API key can read, one value per minute read every 5 minutes, such as bytes and records received and sent, consumer lag, retained bytes, ac…
+- [Ingest Confluent Cloud logs](https://docs-xcor.paloaltonetworks.com/ingest/xcor/integrations/server/confluentcloud/logs.md): Learn how to send Confluent Cloud audit, Connect, Flink, and Tableflow logs to Cortex XCOR.
+
 ### Fivetran
 - [Fivetran](https://docs-xcor.paloaltonetworks.com/ingest/xcor/integrations/server/fivetran.md): Fivetran sync, transformation and connection events from Fivetran webhooks, as logs. Where the Metrics tab is shown, Fivetran connection health from the Fivetran REST API, read every 5 minutes, is also available in preview, such as each connection's setup, sync and update state, whether it is paused…
 - [Ingest Fivetran logs](https://docs-xcor.paloaltonetworks.com/ingest/xcor/integrations/server/fivetran/logs.md): Learn how to send Fivetran webhook events to Cortex XCOR as logs.
