@@ -381,6 +381,7 @@
 
 ### Server integrations
 - [Server integrations](https://docs-xcor.paloaltonetworks.com/ingest/xcor/integrations/server.md): Ingest metrics directly from cloud providers into Cortex XCOR.
+- [Apollo](https://docs-xcor.paloaltonetworks.com/ingest/xcor/integrations/server/apollo.md): Apollo GraphOS insights for one graph from the GraphOS Platform API, for every variant of the graph, such as request and error counts and latency percentiles by operation and client each minute, subgraph fetch counts, errors, and latency each minute, and schema field and enum value usage each hour.
 
 ### AWS
 - [Amazon Web Services](https://docs-xcor.paloaltonetworks.com/ingest/xcor/integrations/server/aws.md): Send AWS metrics and logs to Cortex XCOR.
@@ -389,11 +390,14 @@
 
 ### Azure
 - [Microsoft Azure](https://docs-xcor.paloaltonetworks.com/ingest/xcor/integrations/server/azure.md): Learn how to ingest Azure metrics into Cortex XCOR.
+- [Ingest Azure metrics](https://docs-xcor.paloaltonetworks.com/ingest/xcor/integrations/server/azure/metrics.md): Learn how to ingest Azure metrics into Cortex XCOR.
+- [Ingest Azure logs](https://docs-xcor.paloaltonetworks.com/ingest/xcor/integrations/server/azure/logs.md): Learn how to send Azure resource logs, the Activity Log, and Microsoft Entra ID logs to Cortex XCOR.
 - [Azure metrics available in Cortex XCOR](https://docs-xcor.paloaltonetworks.com/ingest/xcor/integrations/server/azure/azure-metrics.md): Reference the Azure metrics that Cortex XCOR ingests.
 
 ### Server integrations
 - [BlazeMeter](https://docs-xcor.paloaltonetworks.com/ingest/xcor/integrations/server/blazemeter.md): BlazeMeter Performance test results from the v4 API, one value per finished test run, such as response times, percentiles, throughput, hits, and errors by response code, URL, and assertion, for the run and for each request label.
 - [BlazeMeter API Monitoring](https://docs-xcor.paloaltonetworks.com/ingest/xcor/integrations/server/blazemeterapimonitoring.md): BlazeMeter API Monitoring (formerly Runscope) test results for each run and request step, including pass or fail status, assertions, response times, and status codes. Uses the same metric names as the Runscope Datadog integration.
+- [CircleCI](https://docs-xcor.paloaltonetworks.com/ingest/xcor/integrations/server/circleci.md): CircleCI Insights on each listed project''s default branch: daily workflow and job run counts, run time, credits, and recoveries.
 
 ### Cloudflare
 - [Cloudflare](https://docs-xcor.paloaltonetworks.com/ingest/xcor/integrations/server/cloudflare.md): Cloudflare zone analytics from the GraphQL Analytics API: HTTP request, bandwidth, threat, security event, and DNS query metrics per zone.
@@ -404,8 +408,14 @@
 - [Ingest Confluent Cloud metrics](https://docs-xcor.paloaltonetworks.com/ingest/xcor/integrations/server/confluentcloud/metrics.md): Confluent Cloud metrics from the Confluent Cloud Metrics API, for every Kafka cluster, connector, Schema Registry, ksqlDB application, and Flink compute pool the API key can read, one value per minute read every 5 minutes, such as bytes and records received and sent, consumer lag, retained bytes, ac…
 - [Ingest Confluent Cloud logs](https://docs-xcor.paloaltonetworks.com/ingest/xcor/integrations/server/confluentcloud/logs.md): Learn how to send Confluent Cloud audit, Connect, Flink, and Tableflow logs to Cortex XCOR.
 
+### Fastly
+- [Fastly](https://docs-xcor.paloaltonetworks.com/ingest/xcor/integrations/server/fastly.md): Request logs from your Fastly services, streamed by each service's HTTPS logging endpoint. Where the Metrics tab is shown, Fastly delivery metrics for the services of one Fastly account are also available, such as requests, cache hits and misses, response status classes, bytes delivered, origin fetc…
+- [Ingest Fastly metrics](https://docs-xcor.paloaltonetworks.com/ingest/xcor/integrations/server/fastly/metrics.md): Request logs from your Fastly services, streamed by each service's HTTPS logging endpoint. Where the Metrics tab is shown, Fastly delivery metrics for the services of one Fastly account are also available, such as requests, cache hits and misses, response status classes, bytes delivered, origin fetc…
+- [Ingest Fastly logs](https://docs-xcor.paloaltonetworks.com/ingest/xcor/integrations/server/fastly/logs.md): Send Fastly request logs to Cortex XCOR.
+
 ### Fivetran
-- [Fivetran](https://docs-xcor.paloaltonetworks.com/ingest/xcor/integrations/server/fivetran.md): Fivetran sync, transformation and connection events from Fivetran webhooks, as logs. Where the Metrics tab is shown, Fivetran connection health from the Fivetran REST API, read every 5 minutes, is also available in preview, such as each connection's setup, sync and update state, whether it is paused…
+- [Fivetran](https://docs-xcor.paloaltonetworks.com/ingest/xcor/integrations/server/fivetran.md): Fivetran sync, transformation and connection events from Fivetran webhooks, as logs, and Fivetran connection health from the Fivetran REST API, read every 5 minutes, as metrics, such as each connection's setup, sync and update state, whether it is paused, its open tasks and warnings, and the time si…
+- [Ingest Fivetran metrics](https://docs-xcor.paloaltonetworks.com/ingest/xcor/integrations/server/fivetran/metrics.md): Fivetran sync, transformation and connection events from Fivetran webhooks, as logs, and Fivetran connection health from the Fivetran REST API, read every 5 minutes, as metrics, such as each connection's setup, sync and update state, whether it is paused, its open tasks and warnings, and the time si…
 - [Ingest Fivetran logs](https://docs-xcor.paloaltonetworks.com/ingest/xcor/integrations/server/fivetran/logs.md): Learn how to send Fivetran webhook events to Cortex XCOR as logs.
 
 ### Google Cloud
@@ -413,12 +423,24 @@
 - [Ingest Google Cloud metrics](https://docs-xcor.paloaltonetworks.com/ingest/xcor/integrations/server/gcp/metrics.md): Learn how to ingest Google Cloud metrics into Cortex XCOR.
 - [Ingest Google Cloud logs](https://docs-xcor.paloaltonetworks.com/ingest/xcor/integrations/server/gcp/logs.md): Learn how to send Google Cloud logs to Cortex XCOR with a Dataflow job.
 
+### Server integrations
+- [GitLab](https://docs-xcor.paloaltonetworks.com/ingest/xcor/integrations/server/gitlab.md): GitLab.com DORA metrics for the groups and projects you list, such as deployment frequency, lead time for changes, time to restore service and change failure rate for each UTC day, and for each project the latest default-branch pipeline's duration, status, coverage, test results and jobs, and its pr…
+
 ### Salesforce
 - [Salesforce](https://docs-xcor.paloaltonetworks.com/ingest/xcor/integrations/server/salesforce.md): Salesforce org limits from the REST API limits resource, such as the daily API request allocation, storage, and platform events, as the maximum and remaining allocation of each limit, plus the org's license counts and async Apex job counts. Where the Logs tab is shown, the security and audit events…
 - [Ingest Salesforce metrics](https://docs-xcor.paloaltonetworks.com/ingest/xcor/integrations/server/salesforce/metrics.md): Learn how to collect Salesforce org limits, license counts, and async Apex job counts in Cortex XCOR.
 
+### Server integrations
+- [SendGrid](https://docs-xcor.paloaltonetworks.com/ingest/xcor/integrations/server/sendgrid.md): Daily email delivery and engagement statistics for one SendGrid account, such as requests, deliveries, bounces, opens, and clicks, collected every five minutes. Optional cost metrics add the account's credits, its account type, each subuser's credits, and the Marketing Campaigns contact counts.
+
+### Temporal Cloud
+- [Temporal Cloud](https://docs-xcor.paloaltonetworks.com/ingest/xcor/integrations/server/temporalcloud.md): The operational metrics of a Temporal Cloud account, read from its OpenMetrics endpoint every 30 seconds, such as workflow outcomes, task queue backlogs, request and error rates, and Namespace limits, and its control-plane audit logs, read from the Cloud Ops API every five minutes.
+- [Ingest Temporal Cloud metrics](https://docs-xcor.paloaltonetworks.com/ingest/xcor/integrations/server/temporalcloud/metrics.md): The operational metrics of a Temporal Cloud account, read from its OpenMetrics endpoint every 30 seconds, such as workflow outcomes, task queue backlogs, request and error rates, and Namespace limits, and its control-plane audit logs, read from the Cloud Ops API every five minutes.
+- [Ingest Temporal Cloud audit logs](https://docs-xcor.paloaltonetworks.com/ingest/xcor/integrations/server/temporalcloud/logs.md): The operational metrics of a Temporal Cloud account, read from its OpenMetrics endpoint every 30 seconds, such as workflow outcomes, task queue backlogs, request and error rates, and Namespace limits, and its control-plane audit logs, read from the Cloud Ops API every five minutes.
+
 ### Vercel
-- [Vercel](https://docs-xcor.paloaltonetworks.com/ingest/xcor/integrations/server/vercel.md): The log records a Vercel Log Drain sends, such as build output, function logs, requests, and firewall actions, as logs. Where the Metrics tab is shown, Vercel Observability Plus metrics for one team from the Observability query API are also available in preview, read for each 10-minute period about…
+- [Vercel](https://docs-xcor.paloaltonetworks.com/ingest/xcor/integrations/server/vercel.md): The log records a Vercel Log Drain sends, such as build output, function logs, requests, and firewall actions, as logs, and Vercel Observability Plus metrics for one team from the Observability query API, read for each 10-minute period about 30 minutes after it ends, as metrics, such as requests by…
+- [Ingest Vercel metrics](https://docs-xcor.paloaltonetworks.com/ingest/xcor/integrations/server/vercel/metrics.md): The log records a Vercel Log Drain sends, such as build output, function logs, requests, and firewall actions, as logs, and Vercel Observability Plus metrics for one team from the Observability query API, read for each 10-minute period about 30 minutes after it ends, as metrics, such as requests by…
 - [Ingest Vercel logs](https://docs-xcor.paloaltonetworks.com/ingest/xcor/integrations/server/vercel/logs.md): Learn how to send Vercel logs to Cortex XCOR with a Log Drain.
 
 ### CXDOT Collector integrations
